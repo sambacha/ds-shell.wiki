@@ -1,8 +1,6 @@
----
-created: 2022-08-02T20:11:48 (UTC -07:00)
-source: https://www.etalabs.net/sh_tricks.html
-author: Rich
----
+> created: 2022-08-02T20:11:48 (UTC -07:00) <br />
+> source: https://www.etalabs.net/sh_tricks.html
+
 
 # Rich’s sh (POSIX shell) tricks
 
